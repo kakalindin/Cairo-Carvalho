@@ -16,7 +16,7 @@
 
 ## Sobre mim
 
-Estudo Ciência de Dados e Desenvolvimento de Software. O que eu mais curto é pegar um problema real, tipo controle de grana ou uma tarefa repetitiva, e fazer o computador resolver.
+Estudo Ciência de Dados e Desenvolvimento de Software. O que eu mais curto é pegar um problema real, tipo controle de grana ou uma tarefa repetitiva, e dar uma brincada com a coisas que eu gosto como games e livros.
 
 -  Python é a minha base
 -  Automação e integração de dados
