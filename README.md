@@ -1,46 +1,70 @@
-# Cairo Alves de Carvalho
+<div align="center">
 
-Desenvolvedor Python | Automação | Sistemas de dados
+# E aí, eu sou o Cairo 
 
-[GitHub](https://github.com/kakalindin) · [LinkedIn](https://www.linkedin.com/in/cairo-alves-43334135a) · [E-mail](mailto:c4irogamer@gmail.com)
+**Desenvolvedor Python · Automação · Dados**
 
-## Sobre
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cairo-alves-43334135a)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:c4irogamer@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kakalindin)
 
-Estudante de Ciência de Dados e Desenvolvimento de Software, com foco em Python, automação e desenvolvimento web. Construo sistemas voltados para problemas reais — controle financeiro, automação de tarefas repetitivas e integração de dados — priorizando código organizado e escalável.
+🟢 Aberto a vaga júnior e freela
 
-Fundador da **KR**, onde desenvolvo sites institucionais, chatbots de atendimento e soluções de automação para pequenas empresas.
+</div>
 
-🟢 Disponível para projetos freelance e oportunidades como desenvolvedor Junior.
+---
 
-## Stack
+## Sobre mim
+
+Estudo Ciência de Dados e Desenvolvimento de Software. O que eu mais curto é pegar um problema real, tipo controle de grana ou uma tarefa repetitiva, e fazer o computador resolver.
+
+-  Python é a minha base
+-  Automação e integração de dados
+-  Desenvolvimento web
+-  Código organizado e que dá pra crescer
+
+##  Stack
+
+**Linguagens**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Web**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Ferramentas**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 
-## Projetos
+## 🚀 Projetos
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [Comparador de Preços](https://github.com/kakalindin/COMPARADOR-DE-PRE-OS-) | Comparação de preços de produtos usando a API do Mercado Livre — permite pesquisar dois produtos e comparar seus valores | Python |
-| [Códigos & Criptos](https://github.com/kakalindin/C-DIGOS-CRIPTOS) | Projetos e experimentos de programação, incluindo scripts relacionados a criptomoedas | Python |
+###  Analytics de LoL `em desenvolvimento`
+Busca um perfil pelo Riot ID, mostra KDA, winrate e campeões, compara itens usados por Challengers do BR e usa uma IA local pra zoar e dar dicas.
+`Python` `Streamlit` `API da Riot` `Ollama`
 
-> Adicione aqui o Sistema Financeiro, o Site KR e o Chatbot de Atendimento assim que estiverem em repositórios públicos — hoje eles ainda não aparecem no seu GitHub.
+###  [Comparador de Preços](https://github.com/kakalindin/COMPARADOR-DE-PRE-OS-)
+Pesquisa dois produtos usando a API do Mercado Livre e compara os valores.
+`Python`
 
-## 🚀 Objetivos
+###  [Códigos & Criptos](https://github.com/kakalindin/C-DIGOS-CRIPTOS)
+Experimentos de programação, incluindo scripts relacionados a criptomoedas.
+`Python`
 
-- Aprofundar conhecimentos em Ciência de Dados e Desenvolvimento de Software
-- Expandir o Site KR e as automações para pequenas empresas
-- Dominar Python avançado (POO, testes automatizados, boas práticas de código)
-- Evoluir em desenvolvimento web full stack
-- Conquistar minha primeira oportunidade como Desenvolvedor Junior
-- Contribuir com projetos open source
+##  Objetivos como profissional
 
-## Contato
+- [ ] Aprofundar em Ciência de Dados e Desenvolvimento de Software
+- [ ] Dominar Python avançado (POO, testes automatizados, boas práticas)
+- [ ] Evoluir em web full stack
+- [ ] Contribuir com open source
+- [ ] Conquistar a primeira vaga como Dev Júnior
 
-- GitHub: [@kakalindin](https://github.com/kakalindin)
-- E-mail: c4irogamer@gmail.com
-- LinkedIn: [linkedin.com/in/cairo-alves-43334135a](https://www.linkedin.com/in/cairo-alves-43334135a)
+---
 
+<div align="center">
+
+</div>
